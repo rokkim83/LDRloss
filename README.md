@@ -35,4 +35,15 @@ Two pretrained models are available in the `models_pretrained` folder with the f
 To use a pretrained model, copy the corresponding `final_model.pth` file to the `models` folder.
 
 # Citation
-Citation information will be provided soon.
+If you find this work useful in your research, please cite our paper:
+
+```bibtex
+@article{Kim2024Access,
+    author  = {Jin-Hwan Kim and Hanul Kim and Jae Sung Lim and Nam In Park},
+    title   = {Local Contrast Criterion for Verifiable Image Enhancement Network: Layered Difference Representation Loss},
+    journal = {IEEE Access},
+    volume  = {12},
+    pages   = {191682--191694},
+    year    = {2024},
+    doi     = {10.1109/ACCESS.2024.3513419}
+}
