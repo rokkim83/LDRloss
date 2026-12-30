@@ -1,32 +1,38 @@
 # LDRloss
 <img src="algorithm_overview.png">
-LDR loss for image enhancement network<br/>
- └ Layered Difference Representation loss
 
-# Tested Environment 
-* Python = 3.12.1
-* Torch = 2.2.0 including cuda 12.1 and cudnn 8.0
+Layered Difference Representation (LDR) loss for image enhancement networks.
+
+# Tested Environment
+* Python 3.12.1
+* PyTorch 2.2.0 with CUDA 12.1 and cuDNN 8.0
 
 # Datasets
-MIT-Adobe 5K: Original link is <a href="https://data.csail.mit.edu/graphics/fivek/"> here </a> <br/>
-LOL-v2: Original link is <a href="https://github.com/flyywh/CVPR-2020-Semi-Low-Light"> here </a> <br/>
-Mixed dataset is comprised of LOL-v2 and FiveK (we update this soon)
+* MIT-Adobe FiveK: [Original dataset](https://data.csail.mit.edu/graphics/fivek/)
+* LOL-v2: [Original dataset](https://github.com/flyywh/CVPR-2020-Semi-Low-Light)
+* Mixed dataset: A combination of the LOL-v2 and MIT-Adobe FiveK datasets (details will be provided soon).
 
-# Train
-you can train using LDRM_NET.py
-train dataset should be include "input and gt folder" <br/>
-e.g.) train/input<br/>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;               /gt 
+# Training
+You can train the network using `LDRM_NET.py`.
 
-# Test 
-You can test using Test.py
+The training dataset should contain two subfolders: `input` and `gt`, as shown below.
 
-# Pretrained Model
-Two pretrained model files are uploaded to models_pretrained folder. 
- 1. train env.: 1000epoch, alpha 20
- 2. train env.: 500epoch, alpha 10<br/>
- 
-You may use pretrained model file by copying "final_model.pth" to models folder.
+```
+train/
+├── input/
+└── gt/
+```
 
-# Citation 
-We will update soon. 
+# Testing
+You can test the network using `Test.py`.
+
+# Pretrained Models
+Two pretrained models are available in the `models_pretrained` folder with the following training configurations:
+
+1. 1,000 epochs, alpha = 20
+2. 500 epochs, alpha = 10
+
+To use a pretrained model, copy the corresponding `final_model.pth` file to the `models` folder.
+
+# Citation
+Citation information will be provided soon.
